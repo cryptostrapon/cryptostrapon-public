@@ -5,7 +5,7 @@ This repository contains documentation only, no executable code and no secrets.
 ## Reporting a problem
 
 - Use GitHub private vulnerability reporting (Security tab, "Report a vulnerability").
-- Or email cryptostrapon@proton.me.
+- Or email cryptostrapon@pm.me.
 
 Do not include seed phrases, private keys or passwords in any report.
 
