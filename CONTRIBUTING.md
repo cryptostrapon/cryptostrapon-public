@@ -20,4 +20,4 @@ Small pull requests are welcome for typos, broken links, translations and new te
 
 ## Security
 
-If you found a security issue on cryptostrapon.com, please don't open a public issue. Write to cryptostrapon@proton.me.
+If you found a security issue on cryptostrapon.com, please don't open a public issue. Write to cryptostrapon@pm.me.
