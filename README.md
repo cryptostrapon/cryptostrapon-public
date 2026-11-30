@@ -39,4 +39,4 @@ Seen a scam we do not cover yet? Post it in [Discussions](https://github.com/cry
 
 Text in this repository is licensed under [CC BY 4.0](LICENSE.md). Attribution: CryptoStrapon, https://cryptostrapon.com
 
-Contact: cryptostrapon@proton.me
+Contact: cryptostrapon@pm.me
